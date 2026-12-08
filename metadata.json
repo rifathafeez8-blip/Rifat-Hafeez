@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Diagnostics",
+  "description": "CAP & ISO 15189 accredited clinical pathology, molecular genetics, and preventive biomarker testing laboratory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
